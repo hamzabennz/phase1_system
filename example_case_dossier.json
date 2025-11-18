@@ -1,0 +1,49 @@
+{
+    "case_name": "Dolan & Ors, R (On the Application Of) v Secretary of State for Health And Social Care & Anor [2020] EWCA Civ 1605",
+    "court": "England and Wales Court of Appeal (Civil Division)",
+    "date": "2020-12-01",
+    "summary": "The appellants challenged the legality of regulations made by the UK Government in response to the Covid-19 pandemic, which imposed a national lockdown in England starting 26 March 2020. The claimants argued that the regulations unlawfully restricted civil liberties, exceeded the Government's legal powers, and violated rights under the European Convention on Human Rights (ECHR).",
+    "key_issues": [
+        "Whether the Government had the legal power (vires) under the Public Health (Control of Disease) Act 1984 (as amended) to make the lockdown regulations",
+        "Whether the regulations were unlawful under domestic public law principles (e.g., fettering discretion, failure to consider relevant factors, irrationality)",
+        "Whether the regulations violated ECHR rights (Articles 5, 8, 9, 11, and Protocol 1 Articles 1 and 2)"
+    ],
+    "investigation_goal": "To determine the lawfulness of the Covid-19 lockdown regulations made on 26 March 2020, focusing on the scope of ministerial powers, compliance with public law standards, and compatibility with human rights law.",
+    "entities": {
+        "appellants": [
+            "Simon Dolan",
+            "Lauren Monks",
+            "AB (minor)"
+        ],
+        "respondents": [
+            "Secretary of State for Health and Social Care",
+            "Secretary of State for Education"
+        ],
+        "judges": [
+            "Lord Burnett of Maldon CJ",
+            "Lady Justice King",
+            "Lord Justice Singh"
+        ],
+        "counsel": {
+            "appellants": "Mr Philip Havers QC",
+            "respondents": "Sir James Eadie QC"
+        }
+    },
+    "relevant_law": {
+        "statutes": [
+            "Public Health (Control of Disease) Act 1984 (as amended by the Health and Social Care Act 2008)",
+            "Human Rights Act 1998",
+            "European Convention on Human Rights (Articles 5, 8, 9, 11, Protocol 1 Articles 1 and 2)",
+            "Civil Contingencies Act 2004"
+        ],
+        "case_law": [
+            "R v Secretary of State for the Home Department, ex parte Salem",
+            "Boddington v British Transport Police",
+            "R (Black) v Secretary of State for Justice",
+            "Guzzardi v Italy",
+            "Secretary of State for the Home Department v JJ",
+            "DPP v Ziegler",
+            "R (JCWI) v Secretary of State for the Home Department"
+        ]
+    }
+}
